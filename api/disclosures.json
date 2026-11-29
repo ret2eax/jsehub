@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T02:36:07.935Z",
+  "generated": "2026-11-29T16:47:37.591Z",
   "site": "https://jsehub.dev",
   "window_days": 90,
   "count": 470,
@@ -2749,15 +2749,15 @@
       "disclosed": "2026-11-10T00:00:00.000Z",
       "class": "Sandbox escape",
       "description": "Sandbox escape in the DOM: Navigation component",
-      "fix_subject": null,
+      "fix_subject": "Bug 2072096 - Part 2: Clarify meaning of BlobURL::GetNullPrincipal, r=vhilla",
       "project": "mozilla-firefox/firefox",
       "component": "DocShell/Navigation",
       "engine_relevant": false,
-      "confidence": null,
+      "confidence": "low",
       "patched_commit": null,
       "unpatched_commit": null,
-      "patched_date": null,
-      "bug": null,
+      "patched_date": "2026-10-27T00:22:07Z",
+      "bug": 2072096,
       "url": "https://jsehub.dev/#cve=CVE-2026-124855"
     },
     {
