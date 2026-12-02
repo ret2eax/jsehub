@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-02T04:56:56.469Z",
+  "generated": "2026-12-02T17:17:32.194Z",
   "site": "https://jsehub.dev",
   "window_days": 90,
   "count": 536,
   "engine_relevance": {
-    "engine": 105,
+    "engine": 106,
     "non_engine": 410,
-    "undetermined": 21
+    "undetermined": 20
   },
   "items": [
     {
@@ -5186,13 +5186,13 @@
       "class": "Use-after-free",
       "description": "Use after free in DOM",
       "fix_subject": null,
-      "project": "chromium/src",
+      "project": "v8/v8",
       "component": "DOM",
       "engine_relevant": false,
-      "confidence": "high",
-      "patched_commit": "82a730ca3699035e42cf6fe0d124c4c9278f53cb",
-      "unpatched_commit": "c28cad944398fa63c83ac34b8d277fcdc9f377cc",
-      "patched_date": "2026-10-09T09:21:07.000-07:00",
+      "confidence": "low",
+      "patched_commit": null,
+      "unpatched_commit": null,
+      "patched_date": null,
       "bug": 570796613,
       "url": "https://jsehub.dev/#cve=CVE-2026-121100"
     },
@@ -8209,14 +8209,14 @@
       "disclosed": "2026-10-26T00:00:00.000Z",
       "class": "Unspecified",
       "description": "Processing maliciously crafted web content may lead to an unexpected process crash",
-      "fix_subject": null,
+      "fix_subject": "JavaScriptCore: Wasm IPInt br_table stack-depth metadata abort",
       "project": "webkit/webkit",
-      "component": null,
-      "engine_relevant": null,
-      "confidence": "low",
-      "patched_commit": null,
-      "unpatched_commit": null,
-      "patched_date": null,
+      "component": "JavaScriptCore",
+      "engine_relevant": true,
+      "confidence": "high",
+      "patched_commit": "39d44ee622db6eb8a6c82e830bbb12d523eb15a2",
+      "unpatched_commit": "3ec25515702d2fabb3a60aed93c0381c136e825a",
+      "patched_date": "2026-12-02T14:37:23Z",
       "bug": 318522,
       "url": "https://jsehub.dev/#cve=CVE-2026-86985"
     },
