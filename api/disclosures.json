@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T16:34:03.985Z",
+  "generated": "2026-12-05T03:30:58.972Z",
   "site": "https://jsehub.dev",
   "window_days": 90,
   "count": 530,
@@ -7659,7 +7659,7 @@
       "engine_label": "Firefox / SpiderMonkey",
       "vendor": "Mozilla",
       "severity": "high",
-      "reporter": "Minseong Kim",
+      "reporter": "Minseong Kim (mak3bread)",
       "disclosed": "2026-10-27T00:00:00.000Z",
       "class": "Unspecified",
       "description": "Uninitialized memory in the Graphics: Canvas2D component",
