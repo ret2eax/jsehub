@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T00:44:09.472Z",
+  "generated": "2026-12-11T11:39:12.177Z",
   "site": "https://jsehub.dev",
   "window_days": 90,
   "count": 544,
@@ -2693,7 +2693,7 @@
       "confidence": "high",
       "patched_commit": "b2343687a3959b509bffdf462b9bb071d60f54f2",
       "unpatched_commit": "040b2f000f8614af7004f27a25358e0ad6fbcfcc",
-      "patched_date": "2026-11-25T05:00:21.000-08:00",
+      "patched_date": "2026-11-25T13:00:21.000Z",
       "bug": 585624823,
       "url": "https://jsehub.dev/#cve=CVE-2026-141791"
     },
