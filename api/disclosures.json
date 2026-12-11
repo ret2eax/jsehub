@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T09:59:11.841Z",
+  "generated": "2026-12-11T00:44:09.472Z",
   "site": "https://jsehub.dev",
   "window_days": 90,
   "count": 544,
@@ -2693,7 +2693,7 @@
       "confidence": "high",
       "patched_commit": "b2343687a3959b509bffdf462b9bb071d60f54f2",
       "unpatched_commit": "040b2f000f8614af7004f27a25358e0ad6fbcfcc",
-      "patched_date": "2026-11-25T13:00:21.000Z",
+      "patched_date": "2026-11-25T05:00:21.000-08:00",
       "bug": 585624823,
       "url": "https://jsehub.dev/#cve=CVE-2026-141791"
     },
@@ -7080,9 +7080,9 @@
       "component": "GPU",
       "engine_relevant": false,
       "confidence": "high",
-      "patched_commit": "db4fe6fb90a9715a8f23f287b80de3aa23512e57",
-      "unpatched_commit": "068a966727a09a7143b23c6e7493671be96ee24f",
-      "patched_date": "2026-10-13T22:39:49.000Z",
+      "patched_commit": "bf298c5fc5ca97d4e73fa764e72c54e055141af3",
+      "unpatched_commit": "03cde27bcfccaebb5de2838a2e1a4f0639de6525",
+      "patched_date": "2026-10-09T21:11:53.000Z",
       "bug": 569129173,
       "url": "https://jsehub.dev/#cve=CVE-2026-121052"
     },
