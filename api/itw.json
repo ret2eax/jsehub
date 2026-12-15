@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T10:09:47.994Z",
+  "generated": "2026-12-15T04:02:15.386Z",
   "site": "https://jsehub.dev",
   "count": 108,
   "engine_relevance": {
@@ -21,9 +21,9 @@
       "component": "IPC/Sandbox",
       "engine_relevant": false,
       "confidence": "high",
-      "patched_commit": "61cab3f77203671e09402e68738aa217632aed8d",
-      "unpatched_commit": "6eade082d6e540035cdb35ce1715b583116cf733",
-      "patched_date": "2026-11-07T00:02:06.000Z",
+      "patched_commit": "9781769e6e29a29010caa018e7de694cea3692a8",
+      "unpatched_commit": "ded75f0515bdf688294ed059ed2f71e00b6ba559",
+      "patched_date": "2026-11-30T22:13:21.000Z",
       "url": "https://jsehub.dev/#cve=CVE-2026-125350"
     },
     {
