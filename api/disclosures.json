@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T03:39:29.005Z",
+  "generated": "2026-12-16T10:10:11.118Z",
   "site": "https://jsehub.dev",
   "window_days": 90,
   "count": 674,
@@ -2061,9 +2061,9 @@
       "component": "HTML Forms",
       "engine_relevant": false,
       "confidence": "high",
-      "patched_commit": "8dba77baa623976263a77f7f439369aba4957a19",
-      "unpatched_commit": "3a5dc9b28a4b0a386400e54a5df7f30d49d71569",
-      "patched_date": "2026-12-07T16:56:25.000Z",
+      "patched_commit": "e3366659d530c0e1de3755487e7d8e925837cac7",
+      "unpatched_commit": "378ede415838a9cf945c3113614a18788d74be6f",
+      "patched_date": "2026-12-07T21:37:50.000Z",
       "bug": 591913137,
       "url": "https://jsehub.dev/#cve=CVE-2026-153164"
     },
