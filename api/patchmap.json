@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-16T18:29:39.433Z",
+  "generated": "2026-12-17T02:21:59.486Z",
   "site": "https://jsehub.dev",
-  "count": 98,
+  "count": 99,
   "items": [
+    {
+      "cve": "CVE-2024-3157",
+      "engine": "chrome",
+      "project": "chromium/src",
+      "confidence": "high",
+      "patched_commit": "1a19ff70bd54847d818566bd7a1e7c384c419746",
+      "unpatched_commit": "e60436c41f447f759afc753634cd5e40efff7de2",
+      "patched_date": "2024-03-26T17:24:40.000Z"
+    },
     {
       "cve": "CVE-2026-125350",
       "engine": "chrome",
