@@ -4,7 +4,7 @@
   <id>https://jsehub.dev/feed.xml</id>
   <link href="https://jsehub.dev/feed.xml" rel="self"/>
   <link href="https://jsehub.dev/"/>
-  <updated>2026-12-22T15:45:59.232Z</updated>
+  <updated>2026-12-23T01:54:46.637Z</updated>
   <entry>
     <title>CVE-2024-3157 · Chrome / V8 · Out-of-bounds write</title>
     <id>https://jsehub.dev/#cve=CVE-2024-3157</id>
